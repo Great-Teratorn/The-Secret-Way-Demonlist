@@ -27,7 +27,21 @@
             "percent": 100,
             "hz": 240,
             "mobile": false
-        }
+        },
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/W7-Q5tyDySE",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+        },
+        {
+            "user": "Gold Dyno",
+            "link": "https://youtu.be/CmdGD9U1SOI?si=Mnia1GJiT1HxDGZ0",
+            "percent": 100,
+            "hz": 120,
+            "mobile": true
+            }
     ]
 
 }

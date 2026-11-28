@@ -23,5 +23,13 @@
 "difficulty": "easy",
 "secret_way_at": 41,
 "password": "Password Required",
-    "records": [ ]
+    "records": [
+        {
+            "user": "Gold Dyno",
+            "link": "https://youtu.be/0A4HENzM_2o?si=wZNtivn977Mmbcdm",
+            "percent": 100,
+            "hz": 120,
+            "mobile": true
+         }
+    ]
 }
