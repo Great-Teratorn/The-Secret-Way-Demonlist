@@ -15,6 +15,14 @@
 "difficulty": "easy",
 "secret_way_at": 16,
 "password": "Password Required",
-    "records": [ ]
+    "records": [
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/uxa3c_PioU8?si=CVs5cz1ODLjtabc4",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+         }
+    ]
 
 }
