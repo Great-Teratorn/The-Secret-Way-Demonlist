@@ -1,6 +1,6 @@
 {
     "id": 125504051,
-    "name": "XDAY",
+    "name": "XDAY NERFED",
     "author": "Gam3r2234",
     "creators": [
         "Gam3r2234"
@@ -12,6 +12,8 @@
 "secret_way_end": 100,
 "description": "Time the green orb click when your UFO icon is near the end of the platform at 11% and then quickly do two fast clicks to fall between the invisible spikes and the platform, don't click for a bit to fall into the invisible teleport portal to bring you above the level at 12%. Maintain a constant position above the level after being teleported until the end from there.", 
 "difficulty": "extreme",
+"removedReason": "Patched",
+"dateRemoved": "30/11/2026",
 "secret_way_at": 13,
     "records": [
         {
