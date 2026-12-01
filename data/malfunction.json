@@ -37,7 +37,13 @@
             "percent": 100,
             "hz": 60,
             "mobile": false
+        },
+        {
+            "user": "Gold Dyno",
+            "link": "https://youtu.be/TUPSWHTxRkI?si=OkIMUq6rHa8dOwzg",
+            "percent": 100,
+            "hz": 120,
+            "mobile": true
         }
     ]
-
 }

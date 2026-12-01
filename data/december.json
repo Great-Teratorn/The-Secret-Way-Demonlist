@@ -13,5 +13,13 @@
 "description": "Go below the lower slope as the ship at 53%, then fall to the floor after passing the spikes at 54%. Free to the end from there. ", 
 "difficulty": "insane",
 "secret_way_at": 51,
-    "records": [ ]
+    "records": [
+        {
+            "user": "aMaxZon200",
+            "link": "https://www.youtube.com/watch?v=O-YGlqXmY3c",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+         }
+    ]
 }

@@ -27,6 +27,13 @@
             "percent": 100,
             "hz": 240,
             "mobile": false
+        },
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/QEgirQ9bNO8?si=liJ5h8nQQ6ny3goI",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
         }
     ]
 
