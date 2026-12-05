@@ -6,7 +6,7 @@
         
     ],
     "verifier": "unknown",
-    "verification": "https://www.youtube.com/watch?v=t-H6Wtp7iHA",
+    "verification": "https://youtu.be/zt2zrwQK4tM?si=c-vKt08oOX7KI6n7",
     "percentToQualify": 100,
     "secret_way_at": 26,
     "secret_way_start": 26,
@@ -14,6 +14,13 @@
 "description": "At 26%, when you are about to hit the cube portal, go between the upper blocks and saw. Navigate through the obstacles until 28% where you can fall to the floor. Free to the end from there. ", 
 "difficulty": "easy",
     "records": [
+        {
+            "user": "J Schwizzle",
+            "link": "https://youtu.be/zt2zrwQK4tM?si=c-vKt08oOX7KI6n7",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+         },
         {
             "user": "DariGamer13",
             "link": "https://youtu.be/t-H6Wtp7iHA?si=CrONGb9R81QmQPer",
