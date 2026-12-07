@@ -1,0 +1,18 @@
+{
+    "id": 62340218,
+    "name": "NEon",
+    "author": "LightningSL",
+    "creators": [
+        "LightningSL"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/yE9brsiH3j8?si=V0XdQlu56DYWdGrw",
+    "percentToQualify": 100,
+"secret_way_start": 20,
+"secret_way_end": 100,
+"description": "Hold at 19% before the blue pads to skip the transition and enter a teleport portal. Play the following gameplay normally from there until 35.6% where you'll have to skip the ship portal and hold down between the slope and the saw. After that let go between the big saw and the spike structure and stay on the ceiling for the rest of the level.", 
+"difficulty": "easy",
+"secret_way_at": 21,
+"password": "Password Required",
+    "records": [ ]
+}

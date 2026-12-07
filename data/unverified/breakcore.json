@@ -1,0 +1,17 @@
+{
+    "id": 123674931,
+    "name": "Breakcore",
+    "author": "WoofelGD",
+    "creators": [
+        "WoofelGD"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/vbpt6aX6IqQ?si=fs5TlMImjDcTwsum",
+    "percentToQualify": 100,
+"secret_way_start": 64,
+"secret_way_end": 100,
+"description": "Let go of the second dash orb early at 64% to fall out of the level between the block and the spikes.", 
+"difficulty": "extreme",
+"secret_way_at": 64,
+    "records": [ ]
+}

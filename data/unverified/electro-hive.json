@@ -1,0 +1,17 @@
+{
+    "id": 18135848,
+    "name": "Electro Hive",
+    "author": "RadiationV2",
+    "creators": [
+        "RadiationV2"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/Q-23M2IbLQg?si=ZNkF4f9WeD2Qa6kw",
+    "percentToQualify": 100,
+"secret_way_start": 20,
+"secret_way_end": 50,
+"description": "Hold between the slope structure and the big saw at 20% to skip the invisible cube portal. Go over the wave portal at 22% and then play the following gameplay until 50% as the mini wave.", 
+"difficulty": "hard",
+"secret_way_at": 24,
+    "records": [ ]
+}

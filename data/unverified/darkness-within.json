@@ -1,0 +1,18 @@
+{
+    "id": 83006797,
+    "name": "Darkness Within",
+    "author": "Uranox",
+    "creators": [
+        "Uranox"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/XF6de8vhG8k?si=jcHGekE8U4qQDjqO",
+    "percentToQualify": 100,
+"secret_way_start": 67,
+"secret_way_end": 100,
+"description": "Time a jump at around 67.0%-67.2% to fall out of the level between the platforms.", 
+"difficulty": "easy",
+"secret_way_at": 67,
+"password": "Password Required",
+    "records": [ ]
+}

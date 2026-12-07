@@ -1,0 +1,17 @@
+{
+    "id": 90057148,
+    "name": "Terminal Rampancy",
+    "author": "Xyriak",
+    "creators": [
+        "Xyriak"
+    ],
+    "verifier": "None",
+    "verification": "https://youtu.be/7y_5uqxwnzM?si=Oi-ogpXGPAtyzJed",
+    "percentToQualify": 100,
+"secret_way_start": 58,
+"secret_way_end": 100,
+"description": "Hold when you enter the wave portal at 57% to move to the ceiling and release at 57.93% to miss the yellow gravity portal and fall out of the level. Free to the end from there", 
+"difficulty": "extreme",
+"secret_way_at": 58,
+    "records": [ ]
+}
