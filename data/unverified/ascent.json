@@ -1,0 +1,33 @@
+{
+    "id": 112046512,
+    "name": "Ascent",
+    "author": "Rimexon",
+    "creators": [
+        "Rimexon",
+        "Meduminge",
+        "vendash",
+        "RhymerGD",
+        "nZxnt",
+        "Epdjip",
+        "RevueGD",
+        "kngstn",
+        "Heptanone",
+        "PreeZee",
+        "Vexexx",
+        "khelado",
+        "Vintt",
+        "iGrimes",
+        "XenithIsTaken",
+        "Ego11",
+        "IvashkaUA"
+    ],
+    "verifier": "none",
+    "verification": "https://www.youtube.com/watch?v=89hGsYOsdIk",
+    "percentToQualify": 100,
+"secret_way_start": 38,
+"secret_way_end": 100,
+"description": "Hold right above the gear at 37% to go above the level as the ship between the spikes and platform. Hold below the invisible moving block for the rest of the level, just avoid the blocks at 68% and 76%. ", 
+"difficulty": "extreme",
+"secret_way_at": 40,
+    "records": [ ]
+}

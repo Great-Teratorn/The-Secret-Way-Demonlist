@@ -1,0 +1,18 @@
+{
+    "id": 10505306,
+    "name": "Rupture",
+    "author": "Jekko",
+    "creators": [
+        "Jekko"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/oDa-yB_dhGE?si=o3oeW2hypFmU5T15",
+    "percentToQualify": 100,
+"secret_way_start": 68,
+"secret_way_end": 100,
+"description": "Time the yellow orb-portal around the middle and then the blue orb late at 68% to fall off the level.", 
+"difficulty": "insane",
+"secret_way_at": 68,
+"password": "Password Required",
+    "records": [ ]
+}
