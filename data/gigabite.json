@@ -12,7 +12,7 @@
     "secret_way_start": 67,
 "secret_way_end": 100,
 "description": "Spam above the level between the spikes and pillar at 66%. Maintain a constant position offscreen until the end from there (it can be helpful double clicking at 77% since you momentarily lose controls). ", 
-"difficulty": "hard",
+"difficulty": "medium",
     "records": [
         
     ]

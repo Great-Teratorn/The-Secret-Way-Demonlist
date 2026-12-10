@@ -1,0 +1,32 @@
+{
+    "id": 95381296,
+    "name": "Flatline",
+    "author": "Zmlcherry",
+    "creators": [
+        "Freck",
+        "ku3el",
+        "amadei",
+        "smatt",
+        "merunes",
+        "petya",
+        "opium",
+        "creerghost",
+        "deron",
+        "levkid",
+        "grayrain",
+        "cuaer",
+        "nord",
+        "harent",
+        "Dani130",
+        "mikacha"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/yJre_Vezv_E",
+    "percentToQualify": 100,
+"secret_way_start": 54,
+"secret_way_end": 100,
+"description": "Time a jump at 53% to jump out of the level at 54% between the saw and the platform. Stay at the ground to the end except at 71% where you'll have to jump over a structure and hitting a red orb.", 
+"difficulty": "hard",
+"secret_way_at": 71,
+    "records": [ ]
+}
