@@ -1,0 +1,17 @@
+{
+    "id": 34261959,
+    "name": "Cyber Abyss",
+    "author": "Flex",
+    "creators": [
+        "Flex"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/xFp-u7WuXyo",
+    "percentToQualify": 100,
+"secret_way_start": 40,
+"secret_way_end": 100,
+"description": "Go between the teleport portal and the structure as the mini wave at 40%. Free to the end from there.", 
+"difficulty": "hard",
+"secret_way_at": 40,
+    "records": [ ]
+}

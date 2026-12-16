@@ -1,0 +1,20 @@
+{
+    "id": 68177479,
+    "name": "Funkin",
+    "author": "Bluskys",
+    "creators": [
+        "Bluskys",
+        "PhantomArcade",
+        "TorchicZK"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/SLrKnvxo-gU",
+    "percentToQualify": 100,
+"secret_way_start": 20,
+"secret_way_end": 100,
+"description": "Hold with player 1 at 20.2% to jump over the blue pads and jump on the edge of the block before the spike. This will make both icons fall to the ceiling. Play half of the dual for the rest of the level with two inputs.", 
+"difficulty": "insane",
+"secret_way_at": 25,
+"password": "Password Required",
+    "records": [ ]
+}

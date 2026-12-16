@@ -1,0 +1,20 @@
+{
+    "id": 76600437,
+    "name": "Giza Dance",
+    "author": "JFZDash",
+    "creators": [
+        "Existz",
+        "Lyal",
+        "Zyunic",
+        "JFZDash"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/epUR8HbtnHE",
+    "percentToQualify": 100,
+"secret_way_start": 15,
+"secret_way_end": 100,
+"description": "Fly between the block and the spike at 13% (go into the block a little) and fly near the floor to skip the teleport portal at 15%. Fly between invisible spikes at 97%.",
+"difficulty": "easy",
+"secret_way_at": 16,
+    "records": [ ]
+}
