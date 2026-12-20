@@ -20,6 +20,13 @@
             "percent": 100,
             "hz": 60,
             "mobile": false
+        },
+        {
+            "user": "aMaxZon200",
+            "link": "https://www.youtube.com/watch?v=qKstu0YwJqI",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
         }
     ]
 
