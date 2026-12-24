@@ -11,8 +11,16 @@
     "percentToQualify": 100,
 "secret_way_start": 64,
 "secret_way_end": 100,
-"description": "At 62% after just hitting the wave portal, go up a little. Then at 63.2% go between the cube portal and the slopes and keep holding as the wave to the end. ", 
+"description": "At 62% after just hitting the wave portal, go up a little. Then at 63.2% go between the cube portal and the slopes and hold onto the ceiling. Keep holding until 92% where you'll have to let go to dodge a saw structure and fall onto the ground. Stay on the ground from there.", 
 "difficulty": "insane",
 "secret_way_at": 63,
-    "records": [ ]
+    "records": [
+        {
+            "user": "Gold Dyno",
+            "link": "https://youtu.be/D7GSlBsagFk?si=CCuisDU5drDdlB21",
+            "percent": 100,
+            "hz": 120,
+            "mobile": true
+         }
+    ]
 }
