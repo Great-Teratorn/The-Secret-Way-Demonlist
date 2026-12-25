@@ -29,7 +29,7 @@
     "percentToQualify": 100,
 "secret_way_start": 46,
 "secret_way_end": 100,
-"description": "Hold down to the structure after the second to last spike and shortly before the cube portal at 43% and then release after making it past the cube portal. Navigate through the gameplay as the wave until 44% where you can go under the ship portal and then spam between the spikes until 45% where you can fall to the ceiling between the saw and structure with spikes. Stay at the ceiling until 81% where you can hold to the floor. Stay on the floor until the end from there. ", 
+"description": "Fall onto the platform between the spike and cube portal right after your icon passes the second to last spike at 43%. Don’t click to end up bypassing the cube portal and being able to play the next section as the wave. Navigate through the gameplay as the wave until 44% where you can fall between the ship portal and saw and then spam between the spikes until 45% where you can then hold to the ceiling between the saw and the structure with spikes. Continue holding to the ceiling until 81% where you can then release and fall to the floor. Stay on the floor until the end from there.", 
 "difficulty": "insane",
 "secret_way_at": 44,
     "records": [
@@ -39,6 +39,13 @@
             "percent": 100,
             "hz": 240,
             "mobile": false
-         }
+        },
+        {
+            "user": "Gold Dyno",
+            "link": "https://youtu.be/uQ0zvybbW7I?si=Bb-xEtwOEnvscibp",
+            "percent": 100,
+            "hz": 120,
+            "mobile": true
+        }
     ]
 }
