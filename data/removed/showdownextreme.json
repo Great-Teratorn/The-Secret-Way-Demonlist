@@ -1,6 +1,6 @@
 {
 
-    "name": "SHOWDOWN", 
+    "name": "SHOWDOWN (R)", 
     "author": "berrytg",
     "verifier": "noxvera",
     "creators": ["berrytg", "itsnoobpro","Vortexgmd124", "Pyramism", "ItzCubizGMD", "qRapid", "shyguy24", "WendigoGMD", "ApxlloGMD", "scatchieee", "ZeN526"],
@@ -12,6 +12,8 @@
 "secret_way_end": 100,
 "description": "Hold above the level between the structure and dash orb as the wave at 25%. Stay decently above the level until the end from there. ", 
 "difficulty": "extreme",
+"removedReason": "Patched",
+"dateRemoved": "29/12/2026",
     "records": [
         {
             "user": "kolgotochnik",
