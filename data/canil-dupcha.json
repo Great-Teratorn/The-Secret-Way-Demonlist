@@ -14,5 +14,32 @@
 "difficulty": "easy",
 "dateFallen": "01/08/2026",
 "secret_way_at": 57,
-    "records": [ ]
-}
+    "records": [
+        {
+            "user": "Jackypoo",
+            "link": "https://youtu.be/R6wOsih0wRQ?si=cWq8SvS9WUUXnVRS",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/5UgEblmtJcE?si=tWDI-pWMI45TnKwV",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "Lizzy",
+            "link": "https://youtu.be/PAmPYU09WY0?si=88Nkxag1qMiBmX0p",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/xiSwzEHAXxc?si=DdKTkP3t9OQfIqaA",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+        }    ]}

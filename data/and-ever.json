@@ -14,5 +14,20 @@
 "difficulty": "easy",
 "dateFallen": "20/08/2026",
 "secret_way_at": 73,
-    "records": [ ]
+    "records": [
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/NYb-sXylPxc?si=73IbReCd_eO7YHS7",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "Lizzy",
+            "link": "https://youtu.be/yNDok1D05u4?si=fKVj4HxSA683KNxM",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+         }
+    ]
 }

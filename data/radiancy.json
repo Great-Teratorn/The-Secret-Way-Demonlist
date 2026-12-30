@@ -15,13 +15,20 @@
 "dateFallen": "10/10/2026",
 "secret_way_at": 9,
 "password": "Password Required",
-    "records": [
+"records": [
         {
             "user": "Great Teratorn",
             "link": "https://youtu.be/Ifn-hCh4IfA?si=0QrqSjfUQYzxwEuN",
             "percent": 100,
             "hz": 60,
-"mobile": true 
+            "mobile": true
+        },
+        {
+            "user": "Jackypoo",
+            "link": "https://youtu.be/3tQdTMS-LVE?si=Nscv08IY96JJFgTA",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
         },
         {
             "user": "Lizzy",
@@ -38,5 +45,4 @@
             "mobile": false 
         }
     ]
-
 }

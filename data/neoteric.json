@@ -13,6 +13,14 @@
     "secret_way_end": 100,
     "description": "Go upwards as the UFO at 59% while avoiding the orb. Spam so you go above the structure. Stay just above the level until the end from there, and avoid the saws at 72%.  ",
     "dateFallen": "09/09/2026",
-    "records": []
+    "records": [
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/6StEZJ3KbO0?si=qqfGAtZkSnUMqtpG",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+         }
+    ]
 
    }

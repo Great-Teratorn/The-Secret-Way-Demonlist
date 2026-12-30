@@ -15,5 +15,27 @@
 "dateFallen": "08/08/2026",
 "secret_way_at": 15,
 "password": "Not Copyable",
-    "records": [ ]
+    "records": [
+        {
+            "user": "Jackypoo",
+            "link": "https://youtu.be/1vS4SgC_pOg?si=HmsbZ0rgBl1vbOxN",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "Lizzy",
+            "link": "https://youtu.be/w2kRp5Lovfg?si=hbwqFR7ktdXoksn0",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/amPMiZVyt3I?si=mgVyl4WuGb9mZ9oK",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+        }
+    ]
 }

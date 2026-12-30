@@ -15,5 +15,14 @@
 "difficulty": "easy",
 "dateFallen": "21/08/2026",
 "secret_way_at": 27,
-    "records": [ ]
+    "records": [
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/xOZS-uGqGko?si=GP52Eiz8hJbRpf-2",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+         }
+    ]
+
 }

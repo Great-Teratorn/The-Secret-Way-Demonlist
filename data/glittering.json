@@ -6,7 +6,7 @@
         "LunarSimg"
     ],
     "verifier": "Unknown",
-    "verification": "https://youtu.be/BnnxIwxcdRM?si=if6DDQSb9aWFUS7v",
+    "verification": "https://youtu.be/TmsMC8E2c7c?si=FP_CNbVVIkFSvyFE",
     "percentToQualify": 100,
 "secret_way_start": 38,
 "secret_way_end": 60,
@@ -15,5 +15,13 @@
 "dateFallen": "01/08/2026",
 "secret_way_at": 37,
 "password": "Not Copyable",
-    "records": [ ]
+    "records": [
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/TmsMC8E2c7c?si=FP_CNbVVIkFSvyFE",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+         }
+    ]
 }

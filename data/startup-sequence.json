@@ -16,5 +16,19 @@
 "dateFallen": "11/07/2026",
 "secret_way_at": 42,
 "password": "Password Required",
-    "records": [ ]
+    "records": [
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/4YkNS4hFs3g?si=iDRErwJ9cM73gNuV",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+        },
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/LqSnI7VmAKE?si=MTIXUwGQuwhoxGrN",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        }]
 }

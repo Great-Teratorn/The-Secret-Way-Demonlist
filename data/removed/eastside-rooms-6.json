@@ -15,7 +15,13 @@
 "dateRemoved": "09/07/2026",
 "description": "Click the red orb at 12% as early as possible (don't buffer it) and click in the middle of the arrow at 13%. Stay below the level until the end. ",
     "secret_way_at": 13,
-    "records": [
-        
+"records": [
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/l48VXquFINE?si=MNWDm01Xv7YeQ-rv",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+         }
     ]
 }

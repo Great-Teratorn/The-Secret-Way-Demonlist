@@ -15,5 +15,19 @@
 "difficulty": "hard",
 "dateFallen": "10/07/2026",
 "secret_way_at": 68,
-    "records": [ ]
+    "records": [
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/zSnZjwTnVn0?si=lgiycJQ1AjEniHVI",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+        },
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/cp8kuer7C4g?si=KFXpEFVWPR7GQDfm",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        }]
 }

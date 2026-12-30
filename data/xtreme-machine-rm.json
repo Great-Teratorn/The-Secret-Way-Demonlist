@@ -15,5 +15,20 @@
 "dateFallen": "31/08/2026",
 "secret_way_at": 29,
 "password": "Not Copyable",
-    "records": [ ]
+    "records": [
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/FjWxqqPFpVY?si=LrPRBeU0NX0o-6nV",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "Lizzy",
+            "link": "https://youtu.be/lU8ooM-wmzs?feature=shared",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+         }
+    ]
 }

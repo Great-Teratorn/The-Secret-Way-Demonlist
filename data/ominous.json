@@ -5,8 +5,8 @@
     "creators": [
         "Spu7Nix"
     ],
-    "verifier": "Liverlan",
-    "verification": "https://youtu.be/sfC8dmSh1Ew",
+    "verifier": "DariGamer13",
+    "verification": "https://youtu.be/qiY2iyP-nv4?si=G2EQrVGLD3dEHQHN",
     "percentToQualify": 100, 
 "secret_way_start": 47,
 "secret_way_end": 100,
@@ -15,5 +15,19 @@
 "dateFallen": "25/07/2026",
 "secret_way_at": 46,
 "password": "Not Copyable",
-    "records": [ ]
+    "records": [
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/sfC8dmSh1Ew?si=RMxjWrMYy9cRsTaM",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+        },
+        {
+            "user": "Lizzy",
+            "link": "https://youtu.be/RRaQdwwoJOY?si=n7NtiT_QGSu82hij",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        }]
 }

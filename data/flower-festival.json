@@ -27,5 +27,19 @@
 "difficulty": "easy",
 "dateFallen": "01/09/2026",
 "secret_way_at": 23,
-    "records": [ ]
+    "records": [
+        {
+            "user": "Lizzy",
+            "link": "https://youtu.be/EtUErJe3ia4?feature=shared",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/8FGewqWRjk0?si=jo8BODmbpXM4z0V8",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        }]
 }

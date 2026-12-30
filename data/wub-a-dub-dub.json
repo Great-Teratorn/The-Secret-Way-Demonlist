@@ -15,5 +15,13 @@
 "dateFallen": "08/08/2026",
 "secret_way_at": 63,
 "password": "Password Required",
-    "records": [ ]
+    "records": [
+        {
+            "user": "Lizzy",
+            "link": "https://youtu.be/yEFaYgidstw?si=hNHmNHti3RwFNes4",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+         }
+    ]
 }

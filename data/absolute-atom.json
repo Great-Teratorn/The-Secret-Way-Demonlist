@@ -6,7 +6,7 @@
         "- (gw nys15)"
     ],
     "verifier": "Unknown",
-    "verification": "https://www.youtube.com/watch?v=O9IF3L8xCUk",
+    "verification": "https://youtu.be/NRnFbOBl70c?si=vL1ZgLRt7XOKaXhE",
     "percentToQualify": 100,
 "secret_way_start": 44,
 "secret_way_end": 100,
@@ -15,5 +15,19 @@
 "dateFallen": "21/07/2026",
 "secret_way_at": 46,
 "password": "Password Required",
-    "records": [ ]
+    "records": [
+        {
+            "user": "Jackypoo",
+            "link": "https://youtu.be/NRnFbOBl70c?si=vL1ZgLRt7XOKaXhE",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        },
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/Qst4YkqPW58?si=554NGduiKXtG76vt",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        }]
 }

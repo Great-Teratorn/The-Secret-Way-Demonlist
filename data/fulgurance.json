@@ -15,5 +15,13 @@
 "difficulty": "easy",
 "password": "Password Required",
 "dateFallen": "08/09/26",
-    "records": [ ]
+    "records": [
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/TJL3W7b9xxI?si=viCYah6H6EwX3Blj",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+         }
+    ]
 }

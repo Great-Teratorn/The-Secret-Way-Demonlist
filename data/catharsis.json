@@ -16,5 +16,27 @@
 "dateFallen": "09/07/2026",
 "secret_way_at": 38,
 "password": "Password Required",
-    "records": [ ]
+    "records": [
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/5JgjuGTfKqg?si=PBFlIvT8ytnSd2AK",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "Lizzy",
+            "link": "https://youtu.be/-w6yx9POm9g?feature=shared",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/8VriFrRLt3M?si=F9IevZZ9H-5Ma2rS",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        }
+    ]
 }

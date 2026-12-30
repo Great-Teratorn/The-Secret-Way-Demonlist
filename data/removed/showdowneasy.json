@@ -15,7 +15,21 @@
 "dateRemoved": "27/08/2026",
 "description": "Time a jump from the platform at exactly 17.38%, then buffer the yellow orb and skip the pink orb at 18% to fall out of the level. ",
     "secret_way_at": 18,
-    "records": [
-        
+"records": [
+        {
+            "user": "DariGamer13",
+            "link": "https://youtu.be/6WZvAC9tZ3c?si=iL26F0lqY39cdQtP",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "user": "Jackypoo",
+            "link": "https://youtu.be/q1kVjN5eYm4?si=QqcN0uA2eSCyz0aK",
+            "percent": 100,
+            "hz": 60,
+            "mobile": true
+        }
     ]
+
 }

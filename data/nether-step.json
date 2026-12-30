@@ -15,5 +15,13 @@
 "dateFallen": "01/09/2026",
 "secret_way_at": 35,
 "password": "Password Required",
-    "records": [ ]
+    "records": [
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/G3VCgNXH-fs?si=WEbyJBuLGDOgsgt4",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+         }
+    ]
 }

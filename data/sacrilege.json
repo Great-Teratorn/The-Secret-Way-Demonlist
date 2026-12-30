@@ -14,5 +14,13 @@
 "difficulty": "easy",
 "dateFallen": "08/08/2026",
 "secret_way_at": 46,
-    "records": [ ]
+    "records": [
+        {
+            "user": "Liverlan",
+            "link": "https://youtu.be/wChfYFPVD2U?si=xhKhdbiu9Ok8yw4R",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+         }
+    ]
 }
