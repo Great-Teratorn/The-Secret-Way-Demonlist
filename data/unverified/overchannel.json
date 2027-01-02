@@ -1,0 +1,18 @@
+{
+    "id": 57180528,
+    "name": "Overchannel",
+    "author": "Elvii",
+    "creators": [
+        "Elvii"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/Qc4qbc8Rlxs",
+    "percentToQualify": 100,
+"secret_way_start": 70,
+"secret_way_end": 100,
+"description": "Time the dash orb early at 70% to fall out of the level.", 
+"difficulty": "medium",
+"secret_way_at": 70,
+"password": "Password Required",
+    "records": [ ]
+}

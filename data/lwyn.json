@@ -1,6 +1,6 @@
 {
     "id": 140719263,
-    "name": "lwyn ",
+    "name": "lwyn",
     "author": "Y0lis",
     "creators": [
         "Y0lis",
@@ -21,7 +21,7 @@
 "secret_way_start": 62,
 "secret_way_end": 100,
 "description": "Fly up between the saws as the ship at 61.4%. Fall below the level shortly after at 62%. Free to the end from there. ", 
-"difficulty": "medium",
+"difficulty": "easy",
 "secret_way_at": 62,
     "records": [ ]
 }

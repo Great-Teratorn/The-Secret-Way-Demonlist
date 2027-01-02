@@ -10,7 +10,7 @@
     "percentToQualify": 100,
 "secret_way_start": 62,
 "secret_way_end": 100,
-"difficulty": "medium",
+"difficulty": "easy",
 "removedReason": "Patched",
 "dateRemoved": "31/08/2026",
 "description": "At 60% you need to fly into the red pad in the lower part. If you hit the very bottom of the red pad, you'll 'bounce' and die afterwards. But if you manage to hit just above the bottom of the red pad, don't do anything and let the mini ship go between the hitboxes and fall to the floor. Free to the end from there. ",

@@ -1,0 +1,17 @@
+{
+    "id": 114129278,
+    "name": "Trigger Warning",
+    "author": "BuiltInMacro",
+    "creators": [
+        "BuiltInMacro"
+    ],
+    "verifier": "none",
+    "verification": "https://youtu.be/qimNlnADJ8E",
+    "percentToQualify": 100,
+"secret_way_start": 40,
+"secret_way_end": 100,
+"description": "Go under between the blocks at 40.7% and go between the block spike structures to be able to fall out of the level. Hold in the teleport portal at 46.4% to teleport you above the level. Stay near the ceiling and then maintain a constant position for the rest of the level.", 
+"difficulty": "medium",
+"secret_way_at": 44,
+    "records": [ ]
+}
